@@ -1,0 +1,9 @@
+{
+  "id": "folder-tree-map",
+  "name": "Folder Tree Map",
+  "version": "1.5.0",
+  "minAppVersion": "1.5.0",
+  "description": "Left-to-right map of your folder structure, showing recent changes, size and empty folders, with colors per folder level.",
+  "author": "Built by Ajeff13 with Claude",
+  "isDesktopOnly": true
+}
